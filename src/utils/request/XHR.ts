@@ -8,7 +8,7 @@ import { AxiosCanceler } from './axiosCancel'
 import { ContentTypeEnum, RequestEnum } from './typings'
 
 /**
- * @Author      gx12358
+ * @Author smallanyao
  * @DateTime    2023/1/6
  * @lastTime    2023/1/6
  * @description 重新定义axios

@@ -41,7 +41,7 @@ export function trim(str: string, isGlobal?: boolean) {
 }
 
 /**
- * @Author      gx12358
+ * @Author smallanyao
  * @DateTime    2021/11/3
  * @lastTime    2021/11/3
  * @description get参数处理
@@ -69,7 +69,7 @@ export function tansParams(params) {
 }
 
 /**
- * @Author      gx12358
+ * @Author smallanyao
  * @DateTime    2022/10/11
  * @lastTime    2022/10/11
  * @description 判断元素到上一个元素的距离
@@ -99,7 +99,7 @@ export function handleOffsetTop(targetNode: HTMLInputElement) {
 }
 
 /**
- * @Author      gx12358
+ * @Author smallanyao
  * @DateTime    2022/10/11
  * @lastTime    2022/10/11
  * @description 滚动到固定位置
@@ -114,7 +114,7 @@ export function scrollToContainer(options: { count: number; root?: string; durat
 }
 
 /**
- * @Author      gx12358
+ * @Author smallanyao
  * @DateTime    2022/6/20
  * @lastTime    2022/6/20
  * @description 转换数字

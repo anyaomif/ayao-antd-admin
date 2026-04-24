@@ -3,7 +3,7 @@ import PropTypes from 'ant-design-vue/es/_util/vue-types'
 export { PropTypes }
 
 /**
- * @author gx12358 2539306317@qq.com
+ * @author smallanyao smallanyao@gmail.com
  * @description 将url请求参数转为json格式
  * @param url
  * @returns {{}|any}
@@ -21,7 +21,7 @@ export function paramObj(url) {
 }
 
 /**
- * @author gx12358 2539306317@qq.com
+ * @author smallanyao smallanyao@gmail.com
  * @description 父子关系的数组转换成树形结构数据
  * @param data
  * @returns {*}
@@ -52,7 +52,7 @@ export function translateDataToTree(data) {
 }
 
 /**
- * @author gx12358 2539306317@qq.com
+ * @author smallanyao smallanyao@gmail.com
  * @description 树形结构数据转换成父子关系的数组
  * @param data
  * @returns {[]}
@@ -79,7 +79,7 @@ export function translateTreeToData(data) {
 }
 
 /**
- * @author gx12358 2539306317@qq.com
+ * @author smallanyao smallanyao@gmail.com
  * @description 10位时间戳转换
  * @param time
  * @returns {string}
@@ -101,7 +101,7 @@ export function tenBitTimestamp(time) {
 }
 
 /**
- * @author gx12358 2539306317@qq.com
+ * @author smallanyao smallanyao@gmail.com
  * @description 13位时间戳转换
  * @param time
  * @returns {string}

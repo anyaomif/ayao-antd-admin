@@ -3,7 +3,7 @@ import { useStoreUser } from '@/store'
 import { message } from 'ant-design-vue'
 
 /**
- * @author gx12358 2539306317@qq.com
+ * @author smallanyao smallanyao@gmail.com
  * @description 处理code异常
  * @param {*} code
  * @param {*} msg

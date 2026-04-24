@@ -3,7 +3,7 @@ import { defaultSettings } from '@gx-config'
 const { title, titleReverse, titleSeparator } = defaultSettings.system
 
 /**
- * @Author      gx12358
+ * @Author smallanyao
  * @DateTime    2024/9/20
  * @lastTime    2024/9/20
  * @description 设置标题

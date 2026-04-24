@@ -20,8 +20,8 @@ export default async function viteNotice(): Promise<Plugin> {
         chalk.bold(
           chalk.green(
             `👏Welcome to use ${chalk.blue(
-              '[gx-design-pro]'
-            )}, If you feel good, remember to click on the link below to give a star https://github.com/gx12358/vue3-antd-admin`
+              '[ayao-admin]'
+            )}, If you feel good, remember to click on the link below to give a star https://github.com/smallanyao/ayao-antd-admin`
           )
         )
       )

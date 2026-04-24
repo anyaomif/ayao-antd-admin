@@ -4,9 +4,9 @@
 const settingConfig: SettingConfig = {
   system: {
     // 标题 （包括初次加载雪花屏的标题 页面的标题 浏览器的标题）
-    title: 'GX Pro Admin',
+    title: 'AyaoAdmin',
     // 短标题
-    shortName: 'gx_pro_admin',
+    shortName: 'ayao_admin',
     // 标题分隔符
     titleSeparator: ' - ',
     // 标题是否反转 如果为false:"page - title"，如果为ture:"title - page"
@@ -15,12 +15,12 @@ const settingConfig: SettingConfig = {
       // 是否开启水印
       use: true,
       // 水印字符
-      content: 'GX Pro Admin',
+      content: 'AyaoAdmin',
     },
     // 滚动区域选择器
     viewScrollRoot: '.gx-pro-app>.gx-scrollbar>.gx-scrollbar-wrap',
     // pro版本copyright可随意修改
-    copyright: 'gx12358 2539306317@qq.com',
+    copyright: 'AyaoAdmin',
     // 缓存路由的最大数量
     keepAliveMaxNum: 99,
     // 路由模式，可选值为 browser 或 hash

@@ -23,7 +23,7 @@ export interface CancelOptions {
 
 export interface XhtInstance {
   /**
-   * @Author      gx12358
+   * @Author smallanyao
    * @DateTime    2023/1/6
    * @lastTime    2023/1/6
    * @description 请求之前处理config
@@ -31,7 +31,7 @@ export interface XhtInstance {
   beforeRequestHook?: (config: GAxiosOptions) => GAxiosOptions;
 
   /**
-   * @Author      gx12358
+   * @Author smallanyao
    * @DateTime    2023/11/3
    * @lastTime    2023/11/3
    * @description 请求之前返回cancel函数
@@ -81,7 +81,7 @@ export interface GAxiosOptions extends Omit<AxiosRequestConfig, 'headers' | 'met
   ignoreCancelToken?: boolean; // 忽略重复请求
   cancelKey?: string; // 取消请求key（用来需要请求）
   /**
-   * @Author      gx12358
+   * @Author smallanyao
    * @DateTime    2023/1/6
    * @lastTime    2023/1/6
    * @description 请求之前处理config
@@ -89,7 +89,7 @@ export interface GAxiosOptions extends Omit<AxiosRequestConfig, 'headers' | 'met
   beforeRequestHook?: XhtInstance['beforeRequestHook'];
 
   /**
-   * @Author      gx12358
+   * @Author smallanyao
    * @DateTime    2023/11/3
    * @lastTime    2023/11/3
    * @description 请求之前返回cancel函数

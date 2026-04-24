@@ -2,7 +2,7 @@ import { getRandomNumber } from '@gx-design-vue/pro-utils'
 import dayjs from 'dayjs'
 
 /**
- * @Author      gx12358
+ * @Author smallanyao
  * @DateTime    2022/4/22
  * @lastTime    2022/4/22
  * @description 修改文件名

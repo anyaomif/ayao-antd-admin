@@ -18,24 +18,24 @@ export interface UserList {
 }
 
 export const accessTokens = {
-  gx12358: 'gx-accessToken',
+  smallanyao: 'ayao-accessToken',
   admin: 'admin-accessToken',
   editor: 'editor-accessToken',
   no_editor: 'test-accessToken'
 }
 
 export const accounts = {
-  admin: 'gx.design',
-  gx12358: 'aa123456',
-  editor: 'gx.design',
-  no_editor: 'gx.design'
+  admin: 'ayao.admin',
+  smallanyao: 'ayao.admin',
+  editor: 'ayao.admin',
+  no_editor: 'ayao.admin'
 }
 
 export const rolesInfo: RolesInfo[] = [
   {
     roleId: 1,
-    roleKey: 'gx-admin',
-    roleName: 'gx12358-超级管理员',
+    roleKey: 'ayao-admin',
+    roleName: 'ayao-超级管理员',
     status: '0'
   },
   {
@@ -53,7 +53,7 @@ export const rolesInfo: RolesInfo[] = [
 ]
 
 export const tokenAccount = {
-  '1': accessTokens.gx12358,
+  '1': accessTokens.smallanyao,
   '2': accessTokens.admin,
   '3': accessTokens.editor,
   '4': accessTokens.no_editor
@@ -67,7 +67,7 @@ const rolesInfoAccount = {
 }
 
 const nickNameAccount = {
-  '1': 'gx12358',
+  '1': 'smallanyao',
   '2': 'admin',
   '3': 'editor',
   '4': 'no_editor'
@@ -92,7 +92,7 @@ export const defaultUser = (id = 2) => ({
     provinceCode: '340000',
     cityCode: '340100',
     districtCode: '340102',
-    email: 'gx12358@gmail.com',
+    email: 'smallanyao@gmail.com',
     phonenumber: fakerZH_CN.phone.number(),
     introduction: faker.lorem.paragraph(1),
     tags: Array.from({ length: faker.number.int({ min: 4, max: 8 }) }).map(_ => faker.lorem.words({ min: 1, max: 1 })).join(),

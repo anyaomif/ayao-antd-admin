@@ -65,7 +65,7 @@ export default async ({ command, mode }: ConfigEnv): Promise<UserConfig> => {
           replacement: pathResolve('src/components/GDesign') + '/'
         },
         {
-          find: '@gx-admin/hooks',
+          find: '@ayao-admin/hooks',
           replacement: pathResolve('src/hooks') + '/'
         }
       ]
@@ -105,7 +105,7 @@ export default async ({ command, mode }: ConfigEnv): Promise<UserConfig> => {
         ]
       },
       modules: {
-        generateScopedName: 'gx-pro-[local]-[hash:base64:5]'
+        generateScopedName: 'ayao-[local]-[hash:base64:5]'
       },
       preprocessorOptions: {
         less: {

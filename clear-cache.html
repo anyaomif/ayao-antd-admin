@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>清理缓存</title>
+</head>
+<body>
+  <h1>清理浏览器缓存</h1>
+  <button onclick="clearCache()">点击清理缓存</button>
+  <div id="result"></div>
+
+  <script>
+    function clearCache() {
+      // 清理 localStorage
+      localStorage.clear();
+      
+      // 清理 sessionStorage
+      sessionStorage.clear();
+      
+      // 显示结果
+      document.getElementById('result').innerHTML = '<p style="color: green;">缓存已清理！请刷新页面或重新启动开发服务器。</p>';
+      
+      // 3秒后刷新页面
+      setTimeout(() => {
+        window.location.href = '/';
+      }, 3000);
+    }
+  </script>
+</body>
+</html>

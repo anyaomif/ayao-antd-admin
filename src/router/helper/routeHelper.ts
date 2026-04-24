@@ -17,7 +17,7 @@ LayoutMap.set('IframeView', IframeView)
 let dynamicViewsModules: Record<string, () => Promise<Record<string, any>>>
 
 /**
- * @Author      gx12358
+ * @Author smallanyao
  * @DateTime    2021/5/14
  * @lastTime    2021/5/14
  * @description 根路由
@@ -74,7 +74,7 @@ function dynamicImport(
 }
 
 /**
- * @Author      gx12358
+ * @Author smallanyao
  * @DateTime    2021/5/14
  * @lastTime    2021/5/14
  * @description 将后台树形数据菜单和本地菜单结合
@@ -100,7 +100,7 @@ export function getRootMenu(rows: SystemMenuItem[]): SystemMenuItem[] {
 }
 
 /**
- * @Author      gx12358
+ * @Author smallanyao
  * @DateTime    2021/5/14
  * @lastTime    2021/5/14
  * @description 格式化 后端 结构信息并递归生成层级路由表
@@ -201,7 +201,7 @@ function handleMenuParams(menuItem: SystemMenuItem): SystemMenuItem {
 }
 
 /**
- * @Author      gx12358
+ * @Author smallanyao
  * @DateTime    2021/5/14
  * @lastTime    2021/5/14
  * @description 将后台树形结构菜单数据添加后修改属性（具体修改看后台返回值）
@@ -213,7 +213,7 @@ export function buildMenu(list: SystemMenuItem[]): SystemMenuItem[] {
 }
 
 /**
- * @Author      gx12358
+ * @Author smallanyao
  * @DateTime    2021/5/14
  * @lastTime    2021/5/14
  * @description 将后台菜单数据变成树形结构（具体修改看后台返回值）

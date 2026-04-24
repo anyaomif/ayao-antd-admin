@@ -12,11 +12,12 @@ const { waterMark } = defaultSettings.system
 export const layoutConfig: Partial<ProLayoutConfig> = {
   ...themeConfig,
   layout: 'side',
+  title: defaultSettings.system.title || 'AyaoAdmin',
   primaryColor: theme.colorPrimary
 }
 
 /**
- * @Author      gx12358
+ * @Author smallanyao
  * @DateTime    2022/1/11
  * @lastTime    2022/1/11
  * @description store-layout 全局属性
@@ -34,7 +35,7 @@ export const useStoreLayout = defineStore('layout', () => {
       dark: false,
       footerRender: false,
       waterMark: waterMark.use ? { content: waterMark.content } : false,
-      settings: handleThemeConfig(layoutConfig)
+      settings: handleThemeConfig(layoutConfig as ProLayoutConfig)
     }
   })
 

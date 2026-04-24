@@ -3,7 +3,7 @@ import { cloneDeep } from 'lodash-es'
 import { defineStore } from 'pinia'
 
 /**
- * @Author      gx12358
+ * @Author smallanyao
  * @DateTime    2022/1/11
  * @lastTime    2022/1/11
  * @description store-dict 数字字典

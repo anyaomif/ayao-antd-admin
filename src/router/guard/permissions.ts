@@ -1,5 +1,5 @@
 import type { Router, RouteRecordRaw } from 'vue-router'
-import { usePermissions } from '@gx-admin/hooks/system'
+import { usePermissions } from '@ayao-admin/hooks/system'
 import { defaultSettings } from '@gx-config'
 import { isArray } from '@gx-design-vue/pro-utils'
 

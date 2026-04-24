@@ -82,6 +82,7 @@ declare module 'vue' {
     InfoCircleOutlined: typeof import('@ant-design/icons-vue')['InfoCircleOutlined']
     LikeOutlined: typeof import('@ant-design/icons-vue')['LikeOutlined']
     LoadingOutlined: typeof import('@ant-design/icons-vue')['LoadingOutlined']
+    LoginFooter: typeof import('./../src/components/GlobalLayout/LoginFooter/index.vue')['default']
     MessageFilled: typeof import('@ant-design/icons-vue')['MessageFilled']
     MessageOutlined: typeof import('@ant-design/icons-vue')['MessageOutlined']
     PlusOutlined: typeof import('@ant-design/icons-vue')['PlusOutlined']

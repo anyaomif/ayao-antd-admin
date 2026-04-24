@@ -1,8 +1,8 @@
 <script setup lang="ts">
 import Logo from '@/assets/logo.png'
+import LoginFooter from '@/components/GlobalLayout/LoginFooter/index.vue'
 import { isDev } from '@/utils/env'
 import { LockOutlined, UserOutlined } from '@ant-design/icons-vue'
-import { GlobalFooter } from '@gx-design-vue/pro-layout'
 import { useProForm } from '@gx-design-vue/pro-provider'
 import { reactive } from 'vue'
 import { useRoute, useRouter } from 'vue-router'
@@ -26,7 +26,7 @@ const router = useRouter()
 
 const userForm = reactive({
   userName: isDev() ? 'admin' : '',
-  password: isDev() ? 'gx.design' : '',
+  password: isDev() ? 'ayao.admin' : '',
   autoLogin: true
 } as UserState)
 
@@ -80,18 +80,18 @@ const handleSubmit = async () => {
               <img :src="Logo" alt="">
             </div>
             <div :class="$style.loginTitle">
-              GX Pro Admin
+              AyaoAdmin
             </div>
           </div>
           <div :class="$style.loginDesc">
-            GX Pro Admin 是一套基于vue（{{ state.dependencies.vue }}） + ant-design-vue（{{
+            AyaoAdmin 是一套基于vue（{{ state.dependencies.vue }}） + ant-design-vue（{{
               state.dependencies['ant-design-vue']
             }}） 开发的一套后台系统
           </div>
         </div>
         <div :class="$style.loginMain">
           <a-tabs centered>
-            <a-tab-pane tab="账号密码登录" tab-key="user-pd">
+            <a-tab-pane tab="账密登录" tab-key="user-pd">
               <a-form>
                 <a-form-item v-bind="validateInfos.userName" :required="false">
                   <a-input
@@ -110,7 +110,7 @@ const handleSubmit = async () => {
                     v-model:value="userForm.password"
                     size="large"
                     allow-clear
-                    placeholder="密码: gx.design"
+                    placeholder="密码: ayao.admin"
                   >
                     <template #prefix>
                       <LockOutlined />
@@ -126,7 +126,7 @@ const handleSubmit = async () => {
         </div>
       </div>
     </div>
-    <GlobalFooter />
+    <LoginFooter />
   </div>
 </template>
 

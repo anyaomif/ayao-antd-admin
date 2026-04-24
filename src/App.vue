@@ -5,7 +5,7 @@ import ProConfigProvider from '@gx-design-vue/pro-provider'
 import zhCN from 'ant-design-vue/es/locale/zh_CN'
 
 const indicator = h('i', {
-  class: 'iconfont gx-jiazaizhong gx-admin-spin',
+  class: 'iconfont gx-jiazaizhong ayao-admin-spin',
   spin: true
 })
 

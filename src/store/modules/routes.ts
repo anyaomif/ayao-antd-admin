@@ -7,7 +7,7 @@ import { getLevelData } from '@gx-design-vue/pro-utils'
 import { defineStore } from 'pinia'
 
 /**
- * @Author      gx12358
+ * @Author smallanyao
  * @DateTime    2022/1/11
  * @lastTime    2022/1/11
  * @description store-routes 路由
@@ -22,7 +22,7 @@ export const useStoreRoutes = defineStore('routes', () => {
   }, { omitEmpty: false })
 
   /**
-   * @Author      gx12358
+   * @Author smallanyao
    * @DateTime    2022/1/11
    * @lastTime    2022/1/11
    * @description intelligence（前端静态路由）模式设置路由
@@ -33,7 +33,7 @@ export const useStoreRoutes = defineStore('routes', () => {
   }
 
   /**
-   * @Author      gx12358
+   * @Author smallanyao
    * @DateTime    2022/1/11
    * @lastTime    2022/1/11
    * @description all（后端动态路由）

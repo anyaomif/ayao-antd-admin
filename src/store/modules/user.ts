@@ -31,7 +31,7 @@ export const useStoreUser = defineStore('user', () => {
   }, { omitNil: false, omitEmpty: false })
 
   /**
-   * @Author      gx12358
+   * @Author smallanyao
    * @DateTime    2022/1/11
    * @lastTime    2022/1/11
    * @description 登录拦截放行时，设置虚拟角色
@@ -41,7 +41,7 @@ export const useStoreUser = defineStore('user', () => {
   }
 
   /**
-   * @Author      gx12358
+   * @Author smallanyao
    * @DateTime    2022/1/11
    * @lastTime    2022/1/11
    * @description 登录
@@ -81,7 +81,7 @@ export const useStoreUser = defineStore('user', () => {
   }
 
   /**
-   * @Author      gx12358
+   * @Author smallanyao
    * @DateTime    2022/1/11
    * @lastTime    2022/1/11
    * @description 获取用户信息
@@ -107,7 +107,7 @@ export const useStoreUser = defineStore('user', () => {
   }
 
   /**
-   * @Author      gx12358
+   * @Author smallanyao
    * @DateTime    2022/5/15
    * @lastTime    2022/5/15
    * @description 用户退出登录

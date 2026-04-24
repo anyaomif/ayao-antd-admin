@@ -1,5 +1,5 @@
 /**
- * @Author      gx12358
+ * @Author smallanyao
  * @DateTime    2022/4/1
  * @lastTime    2022/4/1
  * @description 环境：本地开发环境
@@ -9,7 +9,7 @@ export function isDev(): boolean {
 }
 
 /**
- * @Author      gx12358
+ * @Author smallanyao
  * @DateTime    2022/4/1
  * @lastTime    2022/4/1
  * @description 环境：正式
@@ -19,7 +19,7 @@ export function isPro(): boolean {
 }
 
 /**
- * @Author      gx12358
+ * @Author smallanyao
  * @DateTime    2022/4/1
  * @lastTime    2022/4/1
  * @description 环境：非开发环境
@@ -29,7 +29,7 @@ export function isBuild(): boolean {
 }
 
 /**
- * @Author      gx12358
+ * @Author smallanyao
  * @DateTime    2022/4/1
  * @lastTime    2022/4/1
  * @description 当前联调环境

@@ -88,11 +88,9 @@ const userLogout = (callBack: Fn) => {
     v-bind="layout.config"
     :route="menuData"
     :breadcrumb="{ routes: breadcrumbRouters }"
+    :apps-logo-list-render="false"
     @logo-click="() => router.push('/')"
   >
-    <template #appLogoListRender>
-      <AppsLogoList :app-list="appList" />
-    </template>
     <template v-if="layout.config.settings.layout === 'wide'" #menuHeaderRender>
       <div class="text-center">
         额外元素

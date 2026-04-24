@@ -2,7 +2,7 @@ import { useReactiveState } from '@gx-design-vue/pro-hooks'
 import { defineStore } from 'pinia'
 
 /**
- * @Author      gx12358
+ * @Author smallanyao
  * @DateTime    2022/1/11
  * @lastTime    2022/1/11
  * @description store-global 全局属性

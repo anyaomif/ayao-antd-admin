@@ -11,7 +11,7 @@ import { defaultSettings } from '@gx-config'
 const { storage, storageName } = defaultSettings.token
 
 /**
- * @Author      gx12358
+ * @Author smallanyao
  * @DateTime    2021/12/27
  * @lastTime    2021/12/27
  * @description 获取accessToken
@@ -33,7 +33,7 @@ export function getAccessToken() {
 }
 
 /**
- * @author gx12358 2539306317@qq.com
+ * @author smallanyao smallanyao@gmail.com
  * @description 存储accessToken
  * @param accessToken
  * @returns {void|*}
@@ -76,7 +76,7 @@ export function setAccessToken(accessToken: string, expired?: number) {
 }
 
 /**
- * @author gx12358 2539306317@qq.com
+ * @author smallanyao smallanyao@gmail.com
  * @description 移除accessToken
  * @returns {void|Promise<void>}
  */
